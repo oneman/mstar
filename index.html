@@ -1,0 +1,26 @@
+<html>
+<head>
+<style>body { margin: 0; }</style>
+<script>
+window.addEventListener("load", (event) => {
+  const c = document.getElementsByTagName("canvas")[0];
+  c.width = window.innerWidth;
+  c.height = window.innerHeight;
+  const ctx = c.getContext("2d");
+  ctx.fillStyle = "#f2B901";
+  ctx.fillRect(0, 0, 2130, 1200);
+});
+window.addEventListener("resize", (event) => {
+  const c = document.getElementsByTagName("canvas")[0];
+  c.width = window.innerWidth;
+  c.height = window.innerHeight;
+  const ctx = c.getContext("2d");
+  ctx.fillStyle = "#32B901";
+  ctx.fillRect(0, 0, 2130, 1200);
+});
+</script>
+</head>
+<body>
+<canvas/>
+</body>
+</html>
